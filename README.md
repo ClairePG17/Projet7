@@ -1,12 +1,36 @@
-# React + Vite
+# Kasa - Application de location immobilière
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Présentation
 
-Currently, two official plugins are available:
+Kasa est une plateforme web de location d’appartements entre particuliers, développée en React dans le cadre d’un projet de formation. L’application présente toutes les annonces issues d’une base de données locale, propose un système de navigation par routes dynamiques, et propose une expérience utilisateur moderne et responsive.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Fonctionnalités
 
-## Expanding the ESLint configuration
+- Affichage de la liste des logements sous forme de cartes visuelles
+- Navigation détaillée pour chaque bien via des routes dynamiques (React Router)
+- Pages de présentation, erreurs 404 personnalisées, et navigation fluide
+- Affichage du détail d’un logement : galerie photo, description, équipements, tags, profil propriétaire, notation
+- Interface responsive (adaptée desktop/mobile)
+- Composants réutilisables et modulaires
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Stack technique
+
+- React (Vite)
+- React Router
+- SCSS (architecture modulaire)
+- JavaScript ES6+
+
+## Installation et utilisation
+
+1. Cloner le dépôt sur votre machine.
+2. Installer les dépendances du projet.
+3. Lancer le serveur de développement pour accéder à Kasa en local.
+
+## Auteur
+
+Claire PRIN-GUENON  
+[https://www.linkedin.com/in/claire-prin-guenon-a885461b5/](https://www.linkedin.com/in/claire-prin-guenon-a885461b5/)
+
+---
+
+> Ce projet met en avant la maîtrise de React, du responsive design et des bonnes pratiques UI/UX en contexte de formation front-end.
